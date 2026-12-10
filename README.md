@@ -20,6 +20,4 @@ Le site est actuellement une page HTML autonome. Pour l’intégrer proprement �
 4. Créer les pages Accueil, À propos, Activités, Galerie, Actualités et Contact dans l’administration.
 5. Pour chaque actualité, créer un article WordPress avec son titre, son texte vérifié, sa catégorie, sa date et son image mise en avant, puis publier ou programmer l’article.
 
-Les éléments de `NW` dans le HTML sont des contenus initiaux à vérifier avant de les publier comme articles. Cette conversion en thème n’est pas encore incluse dans le projet.# AJP asbl – Action Jeunesse et Paix
-
-Site bilingue de l’AJP asbl. HTML principal et images locales dans `ajp-images/`.
+Les éléments de `NW` dans le HTML sont des contenus initiaux à vérifier avant de les publier comme articles. Cette conversion en thème n’est pas encore incluse dans le projet.
